@@ -143,19 +143,6 @@ Tests run automatically on every push through GitHub Actions.
 
 Each session records whether a fall was actually staged (`--real-fall`), so the queries can compare what really happened against what the device detected.
 
-### Results
-Testing in progress. Results will be added after the real test sessions.
-
-## What I learned
-
-- **Start from the real power budget.** Piezoelectric harvesting from walking cannot power the insole on its own, so I switched to a battery with a charging circuit and a charging dock.
-- **Check the parts before adding more.** The ESP32 already has Bluetooth, so a separate Bluetooth module was not needed.
-- **A PCB and a microcontroller are different things.** The PCB is the wiring board; the ESP32 is the processor. The final insole needs both.
-- **Keep the first prototype simple.** Running ML on the insole can wait; prove the sensors and alerts first.
-- **Cheap FSRs are fine for a prototype**, but their readings are better compared to the user's own baseline than to fixed pressure limits.
-- **Debugging skills:** installing the CP2102 USB driver, a pin label mix-up that made the temperature read -127, upload stalls fixed with the BOOT button, and a wrong EmailJS Template ID that caused a 400 error.
-- **Phone limits matter.** Safari on iPhone does not support Web Bluetooth, so the demo uses the Bluefy browser.
-
 ## My role
 <p align="center">
   <img src="media/videos/soldering.gif" width="600">
